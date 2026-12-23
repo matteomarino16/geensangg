@@ -1,4 +1,4 @@
-# https://geensang.com
+# https://www.geensang.com
 User-agent: *
 Allow: /
 Disallow: /data/
@@ -37,4 +37,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://geensang.com/sitemap.xml
+Sitemap: https://www.geensang.com/sitemap.xml
